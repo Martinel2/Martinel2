@@ -97,6 +97,20 @@ Fruition’s latest RAG and editing results come from internal evaluations run t
 - **Backend:** Designed the drug database on Java and Spring Boot with search, autocomplete and DUR risk display. Elasticsearch handles partial matching and autocomplete and Redis caches repeated risk lookups, cutting search responses from 5–7s to 0.8s on average. Built FCM medication reminders and logs, deep-link friend invites and family profile switching.
 - **Exhibition feedback:** Most of the 10 pieces of feedback from two exhibitions asked for health supplements, so I extended search and autocomplete, caution and interaction info, medication reminders and logs, and chatbot answers to health supplements.
 
+### More projects
+
+| Project | What I did |
+| --- | --- |
+| [Shipyard SCM](https://github.com/Martinel2/shipyard-scm) | Designed the database around orders, deliveries, and inventory, reducing duplicate storage and implementing queries and transactions. |
+| [Todo App](https://github.com/Martinel2/Project_Todo) | Built a todo app with Spring Boot and React, including authentication, tests, and Docker deployment on AWS. |
+| [Traffic Control Lab](https://github.com/Martinel2/traffic-control) | Compared response times, memory use, and GC pauses while changing database access patterns and JVM settings under the same load. |
+| [Administrative Calculation Tool](https://github.com/Martinel2/Projects) | Built a Java desktop tool that calculates values from pasted spreadsheet data and compares the results. |
+| [Smart Parking System](https://github.com/Martinel2/smart-parking-system) | Changed port assignments to resolve sensor interference, adjusted training images for vehicle detection, and demonstrated the gate in operation. |
+| [FPGA Arithmetic Game](https://github.com/Martinel2/fpga-arithmetic-game) | Implemented question selection, LCD output, score retention, and LEDs, and revised the register arrangement to fix stale values on the LCD. |
+| [Football Recruitment Platform](https://github.com/Martinel2/cloud) | Implemented posts, comments, and recruitment applications and cancellations in a team project. |
+| [Shopping Mall](https://github.com/Martinel2/SpringProject_Shoppingmall) | Built a Spring Boot shopping mall with product search, a cart, coupons, payments, and refunds. |
+| [200 SIGNAL](https://github.com/Martinel2/200-signal) | Backtested trading rules and built an Android app to track holdings and fees. |
+
 ## Open source
 
 **[Rhwp](https://github.com/edwardkim/rhwp)** (2026.06): Gave Claude Code a work plan and contribution rules to automate the flow from issue analysis to PR, including HWP/HWPX save-error fixes; 7 PRs merged. Listed as a contributor.
