@@ -107,7 +107,7 @@ Fruition’s latest RAG and editing results come from internal evaluations run t
 | [Administrative Calculation Tool](https://github.com/Martinel2/Projects) | Individual | 2022.12–2024.01 | Built a Java desktop tool that calculates values from pasted spreadsheet data and compares the results. |
 | [Smart Parking System](https://github.com/Martinel2/smart-parking-system) | Team · 4 members | 2025.11–2025.12 | Changed port assignments to resolve sensor interference, adjusted training images for vehicle detection, and demonstrated the gate in operation. |
 | [FPGA Arithmetic Game](https://github.com/Martinel2/fpga-arithmetic-game) | Team · 2 members | 2024.11–2024.12 | Implemented question selection, LCD output, score retention, and LEDs, and revised the register arrangement to fix stale values on the LCD. |
-| [Football Recruitment Platform](https://github.com/Martinel2/cloud) | Team · 3 members | 2025.05–2025.06 | Implemented posts, comments, and recruitment applications and cancellations in a team project. |
+| [Football Recruitment Platform](https://github.com/Martinel2/cloud) | Team · 3 members | 2025.05–2025.06 | Implemented posts, comments, and participation applications and cancellations, and deployed the application with GitHub Actions. |
 | [Shopping Mall](https://github.com/Martinel2/SpringProject_Shoppingmall) | Individual | 2025.03–2025.08 | Built a Spring Boot shopping mall with product search, a cart, coupons, payments, and refunds. |
 
 ## Open source
