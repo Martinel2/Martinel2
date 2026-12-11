@@ -102,9 +102,9 @@ Fruition’s latest RAG and editing results come from internal evaluations run t
 | Project | Type | Period | What I did |
 | --- | --- | --- | --- |
 | [Shipyard SCM](https://github.com/Martinel2/shipyard-scm) | Individual | 2025.11–2025.12 | Designed the database around orders, deliveries, and inventory, reducing duplicate storage and implementing queries and transactions. |
-| [Todo App](https://github.com/Martinel2/Project_Todo) | Individual | — | Built a todo app with Spring Boot and React, including authentication, tests, and Docker deployment on AWS. |
+| [Todo App](https://github.com/Martinel2/Project_Todo) | Individual | 2026.01–2026.03 | Built a todo app with Spring Boot and React, including authentication, tests, and Docker deployment on AWS. |
 | [Traffic Control Lab](https://github.com/Martinel2/traffic-control) | Individual | 2025.11 | Compared response times, memory use, and GC pauses while changing database access patterns and JVM settings under the same load. |
-| [Administrative Calculation Tool](https://github.com/Martinel2/Projects) | Individual | — | Built a Java desktop tool that calculates values from pasted spreadsheet data and compares the results. |
+| [Administrative Calculation Tool](https://github.com/Martinel2/Projects) | Individual | 2022.12–2024.01 | Built a Java desktop tool that calculates values from pasted spreadsheet data and compares the results. |
 | [Smart Parking System](https://github.com/Martinel2/smart-parking-system) | Team · 4 members | 2025.11–2025.12 | Changed port assignments to resolve sensor interference, adjusted training images for vehicle detection, and demonstrated the gate in operation. |
 | [FPGA Arithmetic Game](https://github.com/Martinel2/fpga-arithmetic-game) | Team · 2 members | 2024.11–2024.12 | Implemented question selection, LCD output, score retention, and LEDs, and revised the register arrangement to fix stale values on the LCD. |
 | [Football Recruitment Platform](https://github.com/Martinel2/cloud) | Team · 3 members | 2025.05–2025.06 | Implemented posts, comments, and recruitment applications and cancellations in a team project. |
