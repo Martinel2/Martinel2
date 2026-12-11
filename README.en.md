@@ -99,17 +99,16 @@ Fruition’s latest RAG and editing results come from internal evaluations run t
 
 ### More projects
 
-| Project | What I did |
-| --- | --- |
-| [Shipyard SCM](https://github.com/Martinel2/shipyard-scm) | Designed the database around orders, deliveries, and inventory, reducing duplicate storage and implementing queries and transactions. |
-| [Todo App](https://github.com/Martinel2/Project_Todo) | Built a todo app with Spring Boot and React, including authentication, tests, and Docker deployment on AWS. |
-| [Traffic Control Lab](https://github.com/Martinel2/traffic-control) | Compared response times, memory use, and GC pauses while changing database access patterns and JVM settings under the same load. |
-| [Administrative Calculation Tool](https://github.com/Martinel2/Projects) | Built a Java desktop tool that calculates values from pasted spreadsheet data and compares the results. |
-| [Smart Parking System](https://github.com/Martinel2/smart-parking-system) | Changed port assignments to resolve sensor interference, adjusted training images for vehicle detection, and demonstrated the gate in operation. |
-| [FPGA Arithmetic Game](https://github.com/Martinel2/fpga-arithmetic-game) | Implemented question selection, LCD output, score retention, and LEDs, and revised the register arrangement to fix stale values on the LCD. |
-| [Football Recruitment Platform](https://github.com/Martinel2/cloud) | Implemented posts, comments, and recruitment applications and cancellations in a team project. |
-| [Shopping Mall](https://github.com/Martinel2/SpringProject_Shoppingmall) | Built a Spring Boot shopping mall with product search, a cart, coupons, payments, and refunds. |
-| [200 SIGNAL](https://github.com/Martinel2/200-signal) | Backtested trading rules and built an Android app to track holdings and fees. |
+| Project | Type | Period | What I did |
+| --- | --- | --- | --- |
+| [Shipyard SCM](https://github.com/Martinel2/shipyard-scm) | Individual | 2025.11–2025.12 | Designed the database around orders, deliveries, and inventory, reducing duplicate storage and implementing queries and transactions. |
+| [Todo App](https://github.com/Martinel2/Project_Todo) | Individual | — | Built a todo app with Spring Boot and React, including authentication, tests, and Docker deployment on AWS. |
+| [Traffic Control Lab](https://github.com/Martinel2/traffic-control) | Individual | 2025.11 | Compared response times, memory use, and GC pauses while changing database access patterns and JVM settings under the same load. |
+| [Administrative Calculation Tool](https://github.com/Martinel2/Projects) | Individual | — | Built a Java desktop tool that calculates values from pasted spreadsheet data and compares the results. |
+| [Smart Parking System](https://github.com/Martinel2/smart-parking-system) | Team · 4 members | 2025.11–2025.12 | Changed port assignments to resolve sensor interference, adjusted training images for vehicle detection, and demonstrated the gate in operation. |
+| [FPGA Arithmetic Game](https://github.com/Martinel2/fpga-arithmetic-game) | Team · 2 members | 2024.11–2024.12 | Implemented question selection, LCD output, score retention, and LEDs, and revised the register arrangement to fix stale values on the LCD. |
+| [Football Recruitment Platform](https://github.com/Martinel2/cloud) | Team · 3 members | 2025.05–2025.06 | Implemented posts, comments, and recruitment applications and cancellations in a team project. |
+| [Shopping Mall](https://github.com/Martinel2/SpringProject_Shoppingmall) | Individual | 2025.03–2025.08 | Built a Spring Boot shopping mall with product search, a cart, coupons, payments, and refunds. |
 
 ## Open source
 

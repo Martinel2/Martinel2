@@ -111,17 +111,16 @@ Fruition의 최신 RAG·편집 수치는 gpt-6-luna로 3회씩 실행한 내부 
 
 ### 그 밖에 만든 것들
 
-| 프로젝트 | 한 일 |
-| --- | --- |
-| [조선소 SCM](https://github.com/Martinel2/shipyard-scm) | 발주·납품·재고가 연결되도록 DB를 설계하고, 중복 저장을 줄이면서 조회와 거래 처리 기능을 만들었습니다. |
-| [할 일 관리](https://github.com/Martinel2/Project_Todo) | Spring Boot와 React로 할 일 관리를 만들고, 로그인과 테스트부터 Docker 기반 AWS 배포까지 진행했습니다. |
-| [서버 부하 실험](https://github.com/Martinel2/traffic-control) | 같은 부하에서 DB 조회 방식과 JVM 설정을 바꿔 보며 응답 시간, 메모리 사용량, GC 시간을 비교했습니다. |
-| [행정업무 계산 도구](https://github.com/Martinel2/Projects) | 엑셀 내용을 붙여 넣으면 필요한 값을 계산하고 결과를 비교할 수 있는 Java 데스크톱 도구를 만들었습니다. |
-| [스마트 주차 유도 시스템](https://github.com/Martinel2/smart-parking-system) | 센서 간섭이 생겨 연결 포트를 바꾸고, 차량 인식 모델의 학습 이미지를 조정해 차단기 동작까지 시연했습니다. |
-| [FPGA 연산 게임](https://github.com/Martinel2/fpga-arithmetic-game) | 문제 선택과 LCD 출력, 점수 유지, LED 동작을 맡았고, 레지스터 구성을 수정해 LCD에 이전 값이 남는 문제를 고쳤습니다. |
-| [축구 용병 모집](https://github.com/Martinel2/cloud) | 팀 프로젝트에서 게시글과 댓글, 용병 신청·취소 기능을 맡았습니다. |
-| [쇼핑몰](https://github.com/Martinel2/SpringProject_Shoppingmall) | Spring Boot로 상품 검색부터 장바구니, 쿠폰, 결제와 환불까지 이어지는 쇼핑몰을 만들었습니다. |
-| [200 SIGNAL](https://github.com/Martinel2/200-signal) | 매매 규칙을 백테스트로 확인하고, 보유 수량과 수수료를 기록하는 Android 앱으로 만들었습니다. |
+| 프로젝트 | 구분 | 기간 | 한 일 |
+| --- | --- | --- | --- |
+| [조선소 SCM](https://github.com/Martinel2/shipyard-scm) | 개인 | 2025.11–2025.12 | 발주·납품·재고가 연결되도록 DB를 설계하고, 중복 저장을 줄이면서 조회와 거래 처리 기능을 만들었습니다. |
+| [할 일 관리](https://github.com/Martinel2/Project_Todo) | 개인 | — | Spring Boot와 React로 할 일 관리를 만들고, 로그인과 테스트부터 Docker 기반 AWS 배포까지 진행했습니다. |
+| [서버 부하 실험](https://github.com/Martinel2/traffic-control) | 개인 | 2025.11 | 같은 부하에서 DB 조회 방식과 JVM 설정을 바꿔 보며 응답 시간, 메모리 사용량, GC 시간을 비교했습니다. |
+| [행정업무 계산 도구](https://github.com/Martinel2/Projects) | 개인 | — | 엑셀 내용을 붙여 넣으면 필요한 값을 계산하고 결과를 비교할 수 있는 Java 데스크톱 도구를 만들었습니다. |
+| [스마트 주차 유도 시스템](https://github.com/Martinel2/smart-parking-system) | 팀 · 4명 | 2025.11–2025.12 | 센서 간섭이 생겨 연결 포트를 바꾸고, 차량 인식 모델의 학습 이미지를 조정해 차단기 동작까지 시연했습니다. |
+| [FPGA 연산 게임](https://github.com/Martinel2/fpga-arithmetic-game) | 팀 · 2명 | 2024.11–2024.12 | 문제 선택과 LCD 출력, 점수 유지, LED 동작을 맡았고, 레지스터 구성을 수정해 LCD에 이전 값이 남는 문제를 고쳤습니다. |
+| [축구 용병 모집](https://github.com/Martinel2/cloud) | 팀 · 3명 | 2025.05–2025.06 | 팀 프로젝트에서 게시글과 댓글, 용병 신청·취소 기능을 맡았습니다. |
+| [쇼핑몰](https://github.com/Martinel2/SpringProject_Shoppingmall) | 개인 | 2025.03–2025.08 | Spring Boot로 상품 검색부터 장바구니, 쿠폰, 결제와 환불까지 이어지는 쇼핑몰을 만들었습니다. |
 
 ## 오픈소스 기여
 
